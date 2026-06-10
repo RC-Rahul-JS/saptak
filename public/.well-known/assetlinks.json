@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.web.saptak_music.twa",
+      "sha256_cert_fingerprints": [
+        "42:AF:94:14:49:08:64:14:B2:23:A4:C6:17:FD:98:83:56:AF:D7:62:EF:79:D0:15:36:3E:55:47:41:E3:0D:03"
+      ]
+    }
+  }
+]
