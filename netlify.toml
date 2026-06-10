@@ -1,0 +1,16 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# Serve assetlinks.json as a static file — MUST be before the SPA catch-all
+[[redirects]]
+  from = "/.well-known/assetlinks.json"
+  to = "/.well-known/assetlinks.json"
+  status = 200
+  force = true
+
+# SPA fallback — all other routes load index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

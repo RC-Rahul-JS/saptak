@@ -1,5 +1,2 @@
-# Serve assetlinks.json directly — must come BEFORE the catch-all SPA rule
-/.well-known/assetlinks.json  /assetlinks.json  200
-
-# SPA fallback — all other routes go to index.html
+/.well-known/assetlinks.json  /.well-known/assetlinks.json  200
 /*  /index.html  200

@@ -1,2 +1,2 @@
-/.well-known/assetlinks.json  /assetlinks.json  200
-/* /index.html 200
+# This file is intentionally empty.
+# The actual Netlify redirects are in the project root: netlify.toml and public/_redirects
