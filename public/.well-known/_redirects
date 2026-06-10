@@ -1,2 +1,2 @@
-/.well-known/*  /.well-known/:splat  200
+/.well-known/assetlinks.json  /assetlinks.json  200
 /* /index.html 200
